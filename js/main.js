@@ -25,7 +25,7 @@ fetch("data/stats.json", { cache: "no-store" }).then(r => r.json()).then(s => {
   set("osm-changesets", fmt(o.changesets));
   set("osm-hot-cs", fmt(o.hot_changesets));
   set("osm-hot-proj", fmt(o.hot_projects));
-  set("osm-last", o.last_edit ? date(o.last_edit) : "—");
+  set("osm-last", o.last_edit ? date(o.last_edit) : "-");
   set("osm-updated", `Mis à jour automatiquement le ${date(s.updated)} depuis l'API publique d'OpenStreetMap (contributeur depuis ${new Date(o.since).getFullYear()}).`);
 }).catch(() => {});
 

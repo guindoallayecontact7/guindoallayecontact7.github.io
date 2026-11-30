@@ -1,9 +1,9 @@
-TEXTES À LIRE — Série « QGIS pour débutants » (@alti_express)
+TEXTES À LIRE - Série « QGIS pour débutants » (@alti_express)
 Lis à ton rythme, avec ta voix et ton style. Les sous-titres de la vidéo défilent au même moment : ils te servent de repère.
 Astuce : TikTok → Importer la vidéo sans voix → Voix off (micro) → enregistre en suivant les sous-titres.
 
 ============================================================
-ÉPISODE 1 — Installer QGIS sur Windows   (fichier : 09-qgis-ep1-installer-sans-voix.mp4)
+ÉPISODE 1 - Installer QGIS sur Windows   (fichier : 09-qgis-ep1-installer-sans-voix.mp4)
 ============================================================
 [0:00]  Tu veux te mettre à QGIS, mais tu ne sais pas par où commencer ?
 [0:03]  Pas de panique : on l'installe ensemble, étape par étape.
@@ -45,7 +45,7 @@ Astuce : TikTok → Importer la vidéo sans voix → Voix off (micro) → enregi
 [2:02]  À très bientôt pour un nouveau tutoriel !
 
 ============================================================
-ÉPISODE 2 — Afficher des points GPS   (fichier : 10-qgis-ep2-points-gps-sans-voix.mp4)
+ÉPISODE 2 - Afficher des points GPS   (fichier : 10-qgis-ep2-points-gps-sans-voix.mp4)
 ============================================================
 [0:00]  Tu as des coordonnées GPS et tu aimerais les voir sur une carte ?
 [0:03]  Je te montre comment faire avec QGIS, en deux minutes chrono.
@@ -81,7 +81,7 @@ Astuce : TikTok → Importer la vidéo sans voix → Voix off (micro) → enregi
 [1:40]  À très bientôt pour un nouveau tutoriel !
 
 ============================================================
-ÉPISODE 3 — Calculer des superficies   (fichier : 11-qgis-ep3-superficies-sans-voix.mp4)
+ÉPISODE 3 - Calculer des superficies   (fichier : 11-qgis-ep3-superficies-sans-voix.mp4)
 ============================================================
 [0:00]  Autour du lac Wégnia, quelle est la plus grande commune ?
 [0:03]  QGIS te donne la réponse en quelques clics.
@@ -113,7 +113,7 @@ Astuce : TikTok → Importer la vidéo sans voix → Voix off (micro) → enregi
 [1:39]  À très bientôt pour un nouveau tutoriel !
 
 ============================================================
-ÉPISODE 4 — Les images satellites   (fichier : 12-qgis-ep4-image-satellite-sans-voix.mp4)
+ÉPISODE 4 - Les images satellites   (fichier : 12-qgis-ep4-image-satellite-sans-voix.mp4)
 ============================================================
 [0:00]  Voici Bamako, vue de l'espace.
 [0:02]  Cette image satellite est gratuite, et tu peux l'ouvrir dans QGIS.
@@ -148,7 +148,7 @@ Astuce : TikTok → Importer la vidéo sans voix → Voix off (micro) → enregi
 [2:01]  À très bientôt pour un nouveau tutoriel !
 
 ============================================================
-ÉPISODE 5 — La carte de localisation   (fichier : 13-qgis-ep5-carte-localisation-sans-voix.mp4)
+ÉPISODE 5 - La carte de localisation   (fichier : 13-qgis-ep5-carte-localisation-sans-voix.mp4)
 ============================================================
 [0:00]  La carte de localisation, on la retrouve dans tous les rapports et tous les mémoires.
 [0:04]  Aujourd'hui, tu apprends à la faire avec QGIS.
